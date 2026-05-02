@@ -30,7 +30,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning data-app-version="0.23">
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
       </head>
