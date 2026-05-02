@@ -69,8 +69,9 @@ export default function RegisterPage() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
               </svg>
             </div>
-            <h1 className="text-3xl font-bold bg-gradient-to-r from-rose-600 to-pink-600 bg-clip-text text-transparent mb-2">
-              Join Lifeline
+            <h1 className="text-3xl font-bold bg-gradient-to-r from-rose-600 to-pink-600 bg-clip-text text-transparent mb-2 inline-flex items-center justify-center">
+              <span>Join Lifeline</span>
+              <span className="ml-3 text-xs font-semibold text-white/80 bg-rose-600/10 px-2 py-1 rounded">v0.23</span>
             </h1>
             <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed">
               Become a blood donor and save lives. Your journey starts here with a simple registration.
