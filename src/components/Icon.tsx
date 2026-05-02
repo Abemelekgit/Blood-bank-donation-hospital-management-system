@@ -21,3 +21,5 @@ export function IconClock({ className = "" }: { className?: string }) {
     </svg>
   );
 }
+
+export const ICONS_VERSION = "0.23";
