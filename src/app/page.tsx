@@ -33,9 +33,12 @@ export default async function Home() {
 
             {/* Main heading - Premium typography */}
             <h1 className="mt-8 text-6xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-tight">
-              <span className="bg-gradient-to-br from-white via-blue-100 to-white dark:from-white dark:via-blue-200 dark:to-slate-100 bg-clip-text text-transparent">
-                Save Lives<br />
-                <span className="text-red-500 drop-shadow-lg">Every Day.</span>
+              <span className="bg-gradient-to-br from-white via-blue-100 to-white dark:from-white dark:via-blue-200 dark:to-slate-100 bg-clip-text text-transparent inline-flex items-center">
+                <span>
+                  Save Lives<br />
+                  <span className="text-red-500 drop-shadow-lg">Every Day.</span>
+                </span>
+                <span className="ml-4 text-sm font-semibold text-white/70 bg-red-600/10 px-2 py-1 rounded">v0.23</span>
               </span>
             </h1>
 
@@ -109,6 +112,28 @@ export default async function Home() {
               </div>
             </div>
           </div>
+        </Container>
+      </div>
+
+      {/* Urgent Need Banner */}
+      <div className="bg-gradient-to-r from-red-700 via-red-600 to-red-700 text-white py-6">
+        <Container className="flex flex-col md:flex-row items-center justify-between gap-4">
+          <div className="flex items-center gap-3 text-lg font-semibold">
+            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white/15 border border-white/30">⚠️</span>
+            <div>
+              <div>Urgent: O- and B+ donors needed this week</div>
+              <div className="text-sm text-red-100 font-medium">Next mobile drive: Saturday, 10:00 - 16:00 · Bring a valid ID</div>
+            </div>
+          </div>
+          <Link
+            href="/register"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white text-red-700 font-bold shadow-lg hover:shadow-xl transition-transform duration-200 hover:-translate-y-0.5"
+          >
+            <span>Schedule My Donation</span>
+            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </Link>
         </Container>
       </div>
 
