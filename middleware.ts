@@ -26,3 +26,5 @@ export async function middleware(req: NextRequest) {
 export const config = {
   matcher: ["/admin/:path*"],
 };
+
+export const MIDDLEWARE_VERSION = "0.23";
