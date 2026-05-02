@@ -108,6 +108,7 @@ export default function LoginPage() {
             {/* Submit Button */}
             <button
               type="submit"
+              aria-label="Sign in to Staff Portal"
               disabled={loading}
               className="w-full py-4 rounded-xl font-bold text-lg text-white bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 disabled:from-red-600/50 disabled:to-red-700/50 disabled:cursor-not-allowed transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl shadow-lg group relative overflow-hidden"
             >
