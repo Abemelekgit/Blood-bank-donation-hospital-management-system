@@ -53,8 +53,11 @@ export default function LoginPage() {
               </svg>
             </div>
             <h1 className="text-4xl font-black text-white mb-3 tracking-tight">
-              <span className="bg-gradient-to-r from-white via-red-200 to-white bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-white via-red-200 to-white bg-clip-text text-transparent inline-flex items-center">
                 Staff Portal
+                <span className="ml-3 text-xs font-semibold text-red-100 bg-white/10 px-2 py-1 rounded-md">
+                  v0.23
+                </span>
               </span>
             </h1>
             <p className="text-blue-100 font-medium">
