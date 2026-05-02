@@ -7,7 +7,10 @@ function hasStaffRole(role?: string) {
   return role === "NURSE" || role === "DOCTOR" || role === "ADMIN";
 }
 
+const SEARCH_ROUTE_VERSION = "0.23";
+
 export async function GET(req: Request) {
+  void SEARCH_ROUTE_VERSION;
   const session = await getServerSession(authOptions);
   if (!session?.user || !hasStaffRole(session.user.role)) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
