@@ -10,7 +10,10 @@ const RegisterSchema = z.object({
   password: z.string().min(6),
 });
 
+const REGISTER_ROUTE_VERSION = "0.23";
+
 export async function POST(req: Request) {
+  void REGISTER_ROUTE_VERSION;
   const body = await req.json().catch(() => null);
   const parsed = RegisterSchema.safeParse(body);
   if (!parsed.success) {
