@@ -3,10 +3,13 @@ import { prisma } from "@/lib/db";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
 
+const ADMIN_DONOR_ROUTE_VERSION = "0.23";
+
 export async function GET(
   _req: Request,
   ctx: { params: { id: string } }
 ) {
+  void ADMIN_DONOR_ROUTE_VERSION;
   const session = await getServerSession(authOptions);
   const email = session?.user?.email?.toLowerCase();
   if (!email || email !== "staff@bloodline.et") {
