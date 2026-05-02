@@ -1,5 +1,7 @@
 ## Blood Bank Donation – Setup
 
+Version: `0.23`
+
 Features:
 - Client registration (name, email, phone, password)
 - Secure login via credentials
