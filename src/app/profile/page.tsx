@@ -88,8 +88,9 @@ export default function ProfilePage() {
           <div className="inline-block px-5 py-2 rounded-full bg-red-500/15 text-red-600 dark:text-red-400 text-sm font-bold mb-6 border border-red-500/30">
             🩸 Complete Your Profile
           </div>
-          <h1 className="text-5xl md:text-6xl font-black text-slate-900 dark:text-white mb-4 leading-tight">
-            Complete Your <span className="text-red-600 dark:text-red-500">Donor Profile</span>
+          <h1 className="text-5xl md:text-6xl font-black text-slate-900 dark:text-white mb-4 leading-tight inline-flex items-center gap-4">
+            <span>Complete Your <span className="text-red-600 dark:text-red-500">Donor Profile</span></span>
+            <span className="text-sm font-semibold text-white/80 bg-red-600/10 px-2 py-1 rounded">v0.23</span>
           </h1>
           <p className="text-xl text-slate-600 dark:text-slate-300 font-medium">
             Provide your details so our clinical team can screen and schedule your donation.
