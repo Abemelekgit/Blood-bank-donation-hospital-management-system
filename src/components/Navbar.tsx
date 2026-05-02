@@ -25,7 +25,7 @@ export function Navbar() {
   }
 
   return (
-    <nav className="w-full sticky top-0 z-20 border-b bg-white/80 backdrop-blur">
+    <nav data-version="0.23" className="w-full sticky top-0 z-20 border-b bg-white/80 backdrop-blur">
       <div className="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center gap-2">
