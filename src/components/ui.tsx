@@ -15,3 +15,5 @@ export function Section({ title, eyebrow, children, className = "" }: { title: s
     </section>
   );
 }
+
+export const UI_VERSION = "0.23";
