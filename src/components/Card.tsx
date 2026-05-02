@@ -4,6 +4,8 @@ export function Card({ children, className = "" }: { children: ReactNode; classN
   return <div className={`bg-[var(--surface)] border border-[color:var(--border)] rounded-lg shadow-sm transition-transform duration-200 hover:-translate-y-0.5 ${className}`}>{children}</div>;
 }
 
+export const CARD_VERSION = "0.23";
+
 export function CardBody({ children, className = "" }: { children: ReactNode; className?: string }) {
   return <div className={`p-4 ${className}`}>{children}</div>;
 }
